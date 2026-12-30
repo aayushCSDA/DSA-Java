@@ -5,6 +5,7 @@ public class PRINT_DIGITS {
         while(num > 0){
             int rem = num % 10;
             num = num / 10;
+            System.out.println("--DIGITS--");
             System.out.println(rem);
         }
         return 0;
