@@ -5,6 +5,7 @@ Daily DSA Practice in Java | Building Strong Fundamentals
 ---
 
 ## 📌 What I'm Learning
+- Basic Maths
 - Arrays
 - Strings
 - LinkedList
