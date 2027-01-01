@@ -15,7 +15,7 @@ Daily DSA Practice in Java | Building Strong Fundamentals
 - Dynamic Programming
 
 ## 🎯 Goal
-- Daily 1+ DSA Question
+- Daily 1 DSA Question
 - Strong DSA for Internships & Placements
 
 ## 🛠️ Language
